@@ -1,0 +1,10 @@
+corpus/
+testdata/
+java/target/
+rust/target/
+__pycache__/
+vendor/
+dist/
+
+# quick runs
+results/*

@@ -1,0 +1,8 @@
+corpus
+results
+.*
+docs
+java/target
+rust/target
+**/__pycache__
+testdata

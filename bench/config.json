@@ -1,0 +1,13 @@
+{
+  "variants": ["java-jvm", "java-jvm-c2", "java-native", "rust", "go"],
+  "rounds": 5,
+  "clients": [1, 4, 8],
+  "passes": {"1": 2, "4": 4, "8": 4},
+  "first_warmup_s": 20,
+  "warmup_s": 5,
+  "service_cpus": "0-3",
+  "loadgen_cpus": "12-15",
+  "bare": {"loadgen_cpus": "4-5"},
+  "memory": "2g",
+  "env": {"WORKERS": "4", "INTRA_THREADS": "1", "QUEUE": "64"}
+}

@@ -1,0 +1,62 @@
+{
+ "quick": false,
+ "rounds": 5,
+ "config": {
+  "variants": [
+   "java-jvm",
+   "java-jvm-c2",
+   "java-native",
+   "rust",
+   "go"
+  ],
+  "rounds": 5,
+  "clients": [
+   1,
+   4,
+   8
+  ],
+  "passes": {
+   "1": 2,
+   "4": 4,
+   "8": 4
+  },
+  "first_warmup_s": 20,
+  "warmup_s": 5,
+  "service_cpus": "0-3",
+  "loadgen_cpus": "4-5",
+  "bare": {
+   "loadgen_cpus": "4-5"
+  },
+  "memory": "2g",
+  "env": {
+   "WORKERS": "4",
+   "INTRA_THREADS": "1",
+   "QUEUE": "64"
+  }
+ },
+ "load_before": 2.2138671875,
+ "cpu": "AMD EPYC Processor (with IBPB)",
+ "kernel": "6.8.0-149-generic",
+ "images": {
+  "java-jvm": [
+   "sha256:32f80dbbbfcc3cc22903aa4c0c66362eb47ee868fcbe5d5dbc2a066b13e16294",
+   "185977686"
+  ],
+  "java-jvm-c2": [
+   "sha256:039c9940519c69cfb56a694f8683c48884aa0b6fab05dc932ba8b6b6d74a2497",
+   "190463581"
+  ],
+  "java-native": [
+   "sha256:3145c9187eb52fcd0b3aa9e3d3714be0f57b9d07014521e4d48febe09bce905b",
+   "127719049"
+  ],
+  "rust": [
+   "sha256:33771e30b00651b0c6fd82942b84ce846b17fcff9c2dd1347f2c1955614deee3",
+   "110913937"
+  ],
+  "go": [
+   "sha256:d2455968d5b9a96a3d9c05fb414620bbaa447b437d1b024ce5d503b612c71f2e",
+   "116527601"
+  ]
+ }
+}
