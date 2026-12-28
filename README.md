@@ -126,6 +126,7 @@ cache do Hugging Face (revisão `a04fa100e778192aa54d040a983983c6d3ee4ce5`); `MO
 
 ## Licenças e telemetria
 
+- O código deste repositório tem a licença [MIT](LICENSE). Ela não cobre o que ele descarrega: modelos, ONNX Runtime, JDK e GraalVM têm as suas.
 - Os pesos do Indra OCR têm uma licença OpenRAIL-M modificada: livres para investigação e uso pessoal, **com restrições ao uso
   comercial**. Leia-a antes de usar isto num produto. Os pesos nunca são copiados para as imagens nem para este repositório.
 - O Oracle GraalVM usa a licença GFTC.
